@@ -12,11 +12,11 @@ Completed items are marked with `[x]`, and remaining optional or pending items a
 - [x] **Google Play Developer Profile** (`contact.links.googlePlay`): `https://play.google.com/store/apps/developer?id=LOGMAT`
 - [x] **GitHub Profile** (`contact.links.github`): `https://github.com/logmat-code`
 - [x] **Spotify Artist Profile** (`contact.links.spotify` & `music.players.spotify`): `https://open.spotify.com/artist/5Zq2V6HMOv0bzVRYX0ett6`
+- [x] **YouTube Channel** (`contact.links.youtube` & `music.players.youtube`): `https://www.youtube.com/channel/UCRnczy8u7AKtmRj8u2XiNUw` (pending: verify individual gameplay video-to-game mapping).
 - [x] **SoundCloud Profile** (`contact.links.soundcloud` & `music.players.soundcloud`): `https://soundcloud.com/mat-rigozzi/tracks`
 - [x] **Curriculum Vitae** (`contact.cvPath`): `assets/docs/Matias_Agustin_Delega_CV_EN.pdf` with button `"Download CV (PDF)"`.
 - [ ] **Optional Additional Channels**:
   - [ ] LinkedIn profile URL (when confirmed)
-  - [ ] YouTube channel (when confirmed)
   - [ ] Bandcamp profile (when confirmed)
 
 ---
@@ -44,6 +44,10 @@ Published games feature real covers, verified gameplay screenshots, verified con
 ### 2.3 RECOIL EXPRESS: LUCKY CHAMBER (published, itch.io)
 - [x] Jam: Official 2026 Unity Game Jam (theme: Lucky Number). Unity, Browser / WebGL. Link: `https://logmat.itch.io/recoil-express`.
 - [x] Official cover + 3 screenshots from the itch.io page. Description from the public page.
+
+### 2.5 Don’t Follow My Voice (published, itch.io)
+- [x] **Platform**: macOS · Windows · Linux (itch.io downloads). Engine: Unity. Link: `https://logmat.itch.io/dont-follow-my-voice` ("View on itch.io").
+- [x] **Local Assets**: `assets/games/dont-follow-my-voice-cover.png`.
 
 ### 2.4 Last Light (published, itch.io)
 - [x] Jam: 2026 Epic AI MegaJam. Unreal Engine, macOS (Apple Silicon download, ad hoc signed, not notarized). Link: `https://logmat.itch.io/last-light` ("View on itch.io").
@@ -96,11 +100,14 @@ Secondary section strictly featuring verified in-development titles. Excluded pr
 1. [x] **The Floor Is Dying** (`DEV-01`): Verified English concept summary configured. Engine: Unity. (Cross-referenced with CV: original audio and visual asset work).
 2. [x] **The Last Train** (`DEV-02`): Verified English concept summary configured (mechanics presented as planned design concepts). Engine: Unity.
 3. [x] **Necromancers Deck** (`DEV-03`): Exact title preserved. Verified English concept summary configured. Engine: Unity.
-4. [x] **Don’t Follow My Voice** (`DEV-04`): Verified English concept summary configured.
-5. [x] **Memory Ghost** (`DEV-05`): Narrative investigation concept exploring case structure, evidence and deduction systems, and production direction for a 2D pixel-art vertical slice.
+4. [x] **Memory Ghost** (`DEV-04`): Narrative investigation concept exploring case structure, evidence and deduction systems, and production direction for a 2D pixel-art vertical slice.
    - [ ] *Needed when ready for public testing / release*: Public itch.io or store listing, playable build / demo, confirmed game engine, visual asset pack / gameplay screenshots.
-6. [x] **Flesh Circuit** (`DEV-06`): 2D metroidvania concept designed for Metroidvania Month Finale, exploring interconnected exploration and ability-based progression.
+5. [x] **Flesh Circuit** (`DEV-05`): 2D metroidvania concept designed for Metroidvania Month Finale, exploring interconnected exploration and ability-based progression.
    - [ ] *Needed when ready for public testing / release*: Public itch.io page, playable build / demo, confirmed engine, gameplay screenshots.
+6. [x] **Null Sector** (`DEV-06`): Provisional In Development card (no public release found on itch.io).
+   - [ ] *Needed*: Confirmed description, engine, platform, cover/screenshots, public link.
+7. [x] **Shopping Therapy** (`DEV-07`): Provisional In Development card (no public release found on itch.io).
+   - [ ] *Needed*: Confirmed description, engine, platform, cover/screenshots, public link.
 
 
 ---

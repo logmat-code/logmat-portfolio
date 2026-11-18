@@ -1680,3 +1680,61 @@ dialog::backdrop {
 .footer-nav-list a:hover {
   color: var(--text-primary);
 }
+
+/* Jam Results Table in Project Sheet Dialog */
+.dialog-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-elevated);
+}
+
+.dialog-results-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+  text-align: left;
+}
+
+.dialog-results-table th,
+.dialog-results-table td {
+  padding: 0.65rem 0.85rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.dialog-results-table thead th {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  background-color: rgba(255, 255, 255, 0.02);
+}
+
+.dialog-results-table tbody th {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.dialog-results-table tbody td {
+  font-family: var(--font-mono);
+  color: var(--text-secondary);
+}
+
+.dialog-results-table tbody tr.is-overall-row {
+  background-color: rgba(255, 77, 0, 0.08);
+}
+
+.dialog-results-table tbody tr.is-overall-row th,
+.dialog-results-table tbody tr.is-overall-row td {
+  color: var(--text-primary);
+  font-weight: 700;
+  border-bottom: none;
+}
+
+.music-external-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.625rem;
+  align-items: center;
+}

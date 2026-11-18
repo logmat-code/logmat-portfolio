@@ -637,6 +637,54 @@
         bodyEl.appendChild(ctrlSection);
       }
 
+      // Jam Results Table (if present, e.g. My Shadow Quit)
+      if (Array.isArray(item.jamResultsTable) && item.jamResultsTable.length > 0) {
+        const resultsSection = createEl("div", "dialog-section-block");
+        resultsSection.appendChild(
+          createEl("h3", "dialog-section-heading", "Jam Results Breakdown")
+        );
+
+        const tableWrap = createEl("div", "dialog-table-wrap");
+        const table = createEl("table", "dialog-results-table");
+        const caption = createEl(
+          "caption",
+          "sr-only",
+          `${item.title} jam ranking and score breakdown`
+        );
+        table.appendChild(caption);
+
+        const thead = createEl("thead");
+        const headRow = createEl("tr");
+        ["Criterion", "Rank", "Score", "Raw Score"].forEach((col) => {
+          const th = createEl("th", "", col);
+          th.setAttribute("scope", "col");
+          headRow.appendChild(th);
+        });
+        thead.appendChild(headRow);
+        table.appendChild(thead);
+
+        const tbody = createEl("tbody");
+        item.jamResultsTable.forEach((row) => {
+          const tr = createEl("tr");
+          if (row.criterion === "Overall") {
+            tr.className = "is-overall-row";
+          }
+          const th = createEl("th", "", row.criterion);
+          th.setAttribute("scope", "row");
+          tr.append(
+            th,
+            createEl("td", "", row.rank),
+            createEl("td", "", row.score),
+            createEl("td", "", row.rawScore)
+          );
+          tbody.appendChild(tr);
+        });
+        table.appendChild(tbody);
+        tableWrap.appendChild(table);
+        resultsSection.appendChild(tableWrap);
+        bodyEl.appendChild(resultsSection);
+      }
+
       // Screenshots Gallery
       const screenshots = Array.isArray(item.media?.screenshots)
         ? item.media.screenshots.filter((s) => isValidRelativeAsset(s?.src))
@@ -770,6 +818,23 @@
     const tabSoundcloud = document.getElementById("tab-soundcloud");
     const panelSpotify = document.getElementById("panel-spotify");
     const panelSoundcloud = document.getElementById("panel-soundcloud");
+    const externalLinksWrap = document.getElementById("music-external-links");
+    const youtubeUrl =
+      musicData.players?.youtube?.profileUrl || content.contact?.links?.youtube;
+    if (
+      externalLinksWrap &&
+      isValidUrl(youtubeUrl) &&
+      !document.getElementById("music-youtube-link")
+    ) {
+      const ytLink = createEl("a", "btn-external-profile");
+      ytLink.id = "music-youtube-link";
+      ytLink.href = youtubeUrl;
+      ytLink.target = "_blank";
+      ytLink.rel = "noopener noreferrer";
+      ytLink.innerHTML = `<span>YouTube</span> <span aria-hidden="true">↗</span>`;
+      externalLinksWrap.appendChild(ytLink);
+    }
+
     const extLink = document.getElementById("active-player-external-link");
 
     const spotifyProfile =

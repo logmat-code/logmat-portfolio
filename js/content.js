@@ -98,9 +98,16 @@ window.PORTFOLIO_CONTENT = {
         id: "my-shadow-quit",
         code: "JAM-02",
         title: "My Shadow Quit: The Last Flame",
-        badge: "AI Browser Game Jam 5",
-        badgeUrl: "https://itch.io/jam/ai-jam-5",
-        badgeActionLabel: "View Jam Page",
+        badge: "#73 in Theme · #201 Overall",
+        badgeUrl: "https://itch.io/jam/ai-jam-5/rate/5237563",
+        badgeActionLabel: "View Jam Results",
+        jamResultsTable: [
+          { criterion: "Theme", rank: "#73", score: "3.878", rawScore: "4.750" },
+          { criterion: "Fun", rank: "#163", score: "2.858", rawScore: "3.500" },
+          { criterion: "AI Usage", rank: "#165", score: "3.266", rawScore: "4.000" },
+          { criterion: "Graphics", rank: "#177", score: "2.858", rawScore: "3.500" },
+          { criterion: "Overall", rank: "#201", score: "2.449", rawScore: "3.000" }
+        ],
         summary:
           "A dark fantasy puzzle-platformer where a wanderer and their living shadow work together through light and darkness.",
         extendedDescription:
@@ -108,7 +115,7 @@ window.PORTFOLIO_CONTENT = {
         status: "Public / Jam Release",
         platform: "Browser / WebGL",
         jam: "AI Browser Game Jam 5",
-        jamResult: "Official Jam Entry",
+        jamResult: "#73 in Theme · #201 Overall",
         engine: "Unity",
         thirdPartyAssetsNotice:
           "Developed for AI Browser Game Jam 5 (Theme: TORCH) with AI-assisted tools and Unity.",
@@ -295,6 +302,37 @@ window.PORTFOLIO_CONTENT = {
           itchLabel: "View on itch.io",
           embedBuildUrl: ""
         }
+      },
+      {
+        id: "dont-follow-my-voice",
+        code: "REL-01",
+        title: "Don’t Follow My Voice",
+        badge: "Released · Desktop",
+        summary:
+          "A first-person psychological horror and investigation game about conflicting instructions and physical evidence inside a sealed industrial facility.",
+        extendedDescription:
+          "Compare spoken instructions from Mara and the facility’s AI, ECHO, with physical evidence in your surroundings. Solve connected electrical, pressure, and relay puzzles, investigate records, and reach one of two endings. In-development expanded campaign with macOS Universal, Windows x64, and Linux x64 downloads.",
+        status: "Released",
+        platform: "macOS · Windows · Linux",
+        engine: "Unity",
+        controls: [
+          { key: "WASD", action: "Move" },
+          { key: "Mouse", action: "Look" },
+          { key: "E", action: "Interact" },
+          { key: "F", action: "Flashlight" },
+          { key: "Tab", action: "Records and transcript" },
+          { key: "Esc", action: "Pause" }
+        ],
+        media: {
+          coverImage: "assets/games/dont-follow-my-voice-cover.png",
+          coverAlt: "Don’t Follow My Voice official cover artwork",
+          screenshots: []
+        },
+        play: {
+          itchPageUrl: "https://logmat.itch.io/dont-follow-my-voice",
+          itchLabel: "View on itch.io",
+          embedBuildUrl: ""
+        }
       }
     ],
 
@@ -331,16 +369,8 @@ window.PORTFOLIO_CONTENT = {
         engine: "Unity"
       },
       {
-        id: "dont-follow-my-voice",
-        code: "DEV-04",
-        title: "Don’t Follow My Voice",
-        status: "In Development",
-        summary:
-          "A first-person narrative horror game built around conflicting voice instructions, evidence-based puzzles, and consequential choices."
-      },
-      {
         id: "memory-ghost",
-        code: "DEV-05",
+        code: "DEV-04",
         title: "Memory Ghost",
         status: "In Development",
         summary:
@@ -348,11 +378,25 @@ window.PORTFOLIO_CONTENT = {
       },
       {
         id: "flesh-circuit",
-        code: "DEV-06",
+        code: "DEV-05",
         title: "Flesh Circuit",
         status: "In Development",
         summary:
           "A 2D metroidvania concept designed for Metroidvania Month Finale, exploring interconnected exploration, ability-based progression, and focused scope."
+      },
+      {
+        id: "null-sector",
+        code: "DEV-06",
+        title: "Null Sector",
+        status: "In Development",
+        summary: "Independent game project in development."
+      },
+      {
+        id: "shopping-therapy",
+        code: "DEV-07",
+        title: "Shopping Therapy",
+        status: "In Development",
+        summary: "Independent game project in development."
       }
     ]
   },
@@ -374,6 +418,10 @@ window.PORTFOLIO_CONTENT = {
         embedUrl:
           "https://open.spotify.com/embed/artist/5Zq2V6HMOv0bzVRYX0ett6?utm_source=generator&theme=0",
         height: 352
+      },
+      youtube: {
+        profileUrl: "https://www.youtube.com/channel/UCRnczy8u7AKtmRj8u2XiNUw",
+        profileLabel: "YouTube"
       },
       soundcloud: {
         title: "SoundCloud Player",
@@ -453,7 +501,8 @@ window.PORTFOLIO_CONTENT = {
       itchIo: "https://logmat.itch.io/",
       googlePlay: "https://play.google.com/store/apps/developer?id=LOGMAT",
       spotify: "https://open.spotify.com/artist/5Zq2V6HMOv0bzVRYX0ett6",
-      soundcloud: "https://soundcloud.com/mat-rigozzi/tracks"
+      soundcloud: "https://soundcloud.com/mat-rigozzi/tracks",
+      youtube: "https://www.youtube.com/channel/UCRnczy8u7AKtmRj8u2XiNUw"
     }
   }
 };
