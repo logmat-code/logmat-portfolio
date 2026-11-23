@@ -31,7 +31,7 @@ window.PORTFOLIO_CONTENT = {
         href: "#music"
       }
     },
-    featuredGameId: "cursed-harvest"
+    featuredGameId: "dont-follow-my-voice"
   },
 
   games: {
@@ -47,7 +47,7 @@ window.PORTFOLIO_CONTENT = {
         id: "cursed-harvest",
         code: "JAM-01",
         title: "Cursed Harvest",
-        badge: "40th Place · Synty Spooky Jam 2026",
+        badge: "#40 · Synty Spooky Jam 2026",
         badgeUrl: "https://itch.io/jam/synty-spooky-jam-oct26/results",
         badgeActionLabel: "View Jam Results",
         summary:
@@ -57,7 +57,7 @@ window.PORTFOLIO_CONTENT = {
         status: "Released",
         platform: "Android · Browser",
         jam: "Synty Spooky Jam — October 2026",
-        jamResult: "40th Place (Community Choice)",
+        jamResult: "#40 (Community Choice)",
         engine: "Unity",
         thirdPartyAssetsNotice:
           "Built in Unity using stylized 3D environment and character assets from Synty Studios.",
@@ -236,9 +236,17 @@ window.PORTFOLIO_CONTENT = {
         id: "recoil-express",
         code: "JAM-03",
         title: "RECOIL EXPRESS: LUCKY CHAMBER",
-        badge: "Official 2026 Unity Game Jam",
-        badgeUrl: "https://itch.io/jam/official-unity-game-jam-2026",
-        badgeActionLabel: "View Jam Page",
+        badge: "#207 in Fun Factor · #572 Overall",
+        badgeUrl: "https://itch.io/jam/official-unity-game-jam-2026/rate/5354655",
+        badgeActionLabel: "View Jam Results",
+        jamResultsTable: [
+          { criterion: "Fun Factor", rank: "#207", score: "3.175", rawScore: "3.667" },
+          { criterion: "Sound Design", rank: "#511", score: "2.454", rawScore: "2.833" },
+          { criterion: "Uniqueness/Creativity", rank: "#541", score: "2.598", rawScore: "3.000" },
+          { criterion: "Overall", rank: "#572", score: "2.338", rawScore: "2.700" },
+          { criterion: "Visual Design", rank: "#720", score: "2.021", rawScore: "2.333" },
+          { criterion: "Narrative Design", rank: "#741", score: "1.443", rawScore: "1.667" }
+        ],
         summary:
           "A top-down action roguelite where gun recoil is your only way to move. Aim opposite your destination, fire to launch yourself across the room, and make every seventh shot count.",
         extendedDescription:
@@ -246,7 +254,7 @@ window.PORTFOLIO_CONTENT = {
         status: "Released",
         platform: "Browser / WebGL",
         jam: "Official 2026 Unity Game Jam",
-        jamResult: "Official Jam Entry",
+        jamResult: "#207 in Fun Factor · #572 Overall",
         engine: "Unity",
         controls: [
           { key: "Mouse", action: "Aim" },

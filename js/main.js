@@ -188,6 +188,23 @@
       publishedGames.find((g) => g.id === featuredId) || publishedGames[0];
 
     if (featuredGame) {
+      const cardEl = document.querySelector(".hero-featured-card");
+      if (cardEl && isNonEmptyString(featuredGame.title)) {
+        cardEl.setAttribute("aria-label", `Featured game: ${featuredGame.title}`);
+      }
+      const jamTagEl = document.querySelector(".featured-jam-tag");
+      if (jamTagEl) {
+        jamTagEl.textContent = featuredGame.jam || `${featuredGame.engine || "Unity"} · ${featuredGame.status || "Released"}`;
+      }
+      const imgEl = document.querySelector(".featured-media-frame img");
+      if (imgEl && isNonEmptyString(featuredGame.media?.coverImage)) {
+        imgEl.src = featuredGame.media.coverImage;
+        imgEl.alt = featuredGame.media.coverAlt || `${featuredGame.title} cover artwork`;
+      }
+      const badgeEl = document.querySelector(".featured-badge");
+      if (badgeEl) {
+        badgeEl.textContent = featuredGame.badge || featuredGame.status || "Released";
+      }
       const titleEl = document.querySelector(".featured-title");
       if (titleEl && isNonEmptyString(featuredGame.title)) {
         titleEl.textContent = featuredGame.title;

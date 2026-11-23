@@ -27,8 +27,8 @@ Published games feature real covers, verified gameplay screenshots, verified con
 
 ### 2.1 Cursed Harvest
 - [x] **Official Jam**: Synty Spooky Jam — October 2026.
-- [x] **Official Jam Ranking**: 40th Place (Community Choice, Score: 2.465, 10 ratings).
-- [x] **Badge**: `"40th Place · Synty Spooky Jam 2026"` with link to `"View Jam Results"` (`https://itch.io/jam/synty-spooky-jam-oct26/results`).
+- [x] **Official Jam Ranking**: #40 (Community Choice, Score: 2.465, 10 ratings).
+- [x] **Badge**: `"#40 · Synty Spooky Jam 2026"` with link to `"View Jam Results"` (`https://itch.io/jam/synty-spooky-jam-oct26/results`).
 - [x] **Third-Party Asset Notice**: Built in Unity using stylized 3D environment and character assets from Synty Studios.
 - [x] **Platforms**: Android · Browser (WebGL).
 - [x] **Status**: Released.
