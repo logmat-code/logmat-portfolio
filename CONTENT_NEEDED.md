@@ -41,6 +41,12 @@ Published games feature real covers, verified gameplay screenshots, verified con
   - `assets/games/cursed-harvest-screen-3.png`
 - [x] **Verified Controls**: WASD / Virtual Touch (Move), ESC / Pause (Pause game), Mouse / Tap (UI), ENTER / Button (Confirm).
 
+### 2.6 NEON DRIFT. (Mobile Release)
+- [x] **Official Store**: Google Play (`com.logmat.neondrift`).
+- [x] **Status**: Released. **Platform**: Android (Google Play).
+- [x] **Local Assets**: `assets/games/neon-drift-cover.png`, `assets/games/neon-drift-screen-[1..3].png`.
+- [ ] *Pending confirmation*: Game engine and documented controls (not specified on store listing).
+
 ### 2.3 RECOIL EXPRESS: LUCKY CHAMBER (published, itch.io)
 - [x] Jam: Official 2026 Unity Game Jam (theme: Lucky Number). Unity, Browser / WebGL. Link: `https://logmat.itch.io/recoil-express`.
 - [x] Official cover + 3 screenshots from the itch.io page. Description from the public page.

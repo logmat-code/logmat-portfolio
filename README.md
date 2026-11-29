@@ -76,6 +76,7 @@ All texts, games, music embeds, and contact details are managed in `js/content.j
 - `My Shadow Quit: The Last Flame`: AI Browser Game Jam 5 (Theme: Torch, WebGL).
 - `1% Battery`: Mobile arcade runner published on Google Play (`com.logmat.onepercentbattery`).
 - `Gravity Switch`: Mobile arcade runner published on Google Play (`com.logmat.gravityswitch`).
+- `NEON DRIFT.`: Arcade drifting game published on Google Play (`com.logmat.neondrift`).
 - `RECOIL EXPRESS: LUCKY CHAMBER`: Official 2026 Unity Game Jam entry (Unity, Browser / WebGL) on itch.io.
 - `Last Light`: 2026 Epic AI MegaJam entry (Unreal Engine, macOS download) on itch.io.
 - Direct external links to Google Play and itch.io are displayed by default. If you configure a direct embed build URL in `play.embedBuildUrl`, the "Play Here" in-portfolio modal button activates automatically for browser builds.

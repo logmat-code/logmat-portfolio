@@ -233,6 +233,44 @@ window.PORTFOLIO_CONTENT = {
         }
       },
       {
+        id: "neon-drift",
+        code: "MOB-03",
+        title: "NEON DRIFT.",
+        badge: "Google Play Release",
+        badgeUrl: "https://play.google.com/store/apps/details?id=com.logmat.neondrift",
+        badgeActionLabel: "View on Google Play",
+        summary:
+          "An arcade driving game built around drifting, weaving through traffic, building Flow multipliers, and chasing high-score records.",
+        extendedDescription:
+          "Chain drifts to build your Flow multiplier and charge your boost while dodging traffic and pulling off near misses. Earn Neon Credits to unlock cars, upgrade engine, turbo, steering, drift control, brakes, and durability, and customize paint, liveries, rims, underglow, and tire smoke.",
+        status: "Released",
+        platform: "Android (Google Play)",
+        media: {
+          coverImage: "assets/games/neon-drift-cover.png",
+          coverAlt: "NEON DRIFT. arcade driving game cover on Google Play",
+          screenshots: [
+            {
+              src: "assets/games/neon-drift-screen-1.png",
+              alt: "NEON DRIFT. arcade drifting and traffic dodging gameplay",
+              caption: "Chain drifts and weave through traffic"
+            },
+            {
+              src: "assets/games/neon-drift-screen-2.png",
+              alt: "NEON DRIFT. Flow multiplier and boost gameplay",
+              caption: "Build Flow multipliers and charge boost"
+            },
+            {
+              src: "assets/games/neon-drift-screen-3.png",
+              alt: "NEON DRIFT. garage upgrades and car customization",
+              caption: "Unlock cars, upgrades, and visual customization"
+            }
+          ]
+        },
+        play: {
+          googlePlayUrl: "https://play.google.com/store/apps/details?id=com.logmat.neondrift"
+        }
+      },
+      {
         id: "recoil-express",
         code: "JAM-03",
         title: "RECOIL EXPRESS: LUCKY CHAMBER",
