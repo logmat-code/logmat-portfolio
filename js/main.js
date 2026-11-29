@@ -250,15 +250,19 @@
     }
 
     // 2.1 Render Published & Jam Games
-    const publishedGrid = document.getElementById("games-published-grid");
+    const releasedGrid = document.getElementById("games-released-grid");
+    const jamsGrid = document.getElementById("games-jams-grid");
     const publishedGames = Array.isArray(gamesData.published)
       ? gamesData.published
       : [];
 
-    if (publishedGrid) {
-      publishedGrid.replaceChildren();
+    if (releasedGrid) releasedGrid.replaceChildren();
+    if (jamsGrid) jamsGrid.replaceChildren();
 
+    if (releasedGrid || jamsGrid) {
       publishedGames.forEach((game) => {
+        const targetGrid = game.category === "jam" ? jamsGrid : releasedGrid;
+        if (!targetGrid) return;
         const card = createEl("article", "game-showcase-card");
         card.setAttribute("role", "listitem");
         if (isNonEmptyString(game.id)) {
@@ -343,20 +347,24 @@
 
         footer.appendChild(actionsWrap);
         card.append(mediaWrap, body, footer);
-        publishedGrid.appendChild(card);
+        targetGrid.appendChild(card);
       });
     }
 
     // 2.2 Render In-Development Games (Strictly the 7 confirmed titles)
     const devGrid = document.getElementById("games-dev-grid");
+    const vrGrid = document.getElementById("games-vr-grid");
     const devProjects = Array.isArray(gamesData.inDevelopment)
       ? gamesData.inDevelopment
       : [];
 
-    if (devGrid) {
-      devGrid.replaceChildren();
+    if (devGrid) devGrid.replaceChildren();
+    if (vrGrid) vrGrid.replaceChildren();
 
+    if (devGrid || vrGrid) {
       devProjects.forEach((proj) => {
+        const targetDevGrid = proj.category === "vr" ? vrGrid : devGrid;
+        if (!targetDevGrid) return;
         const card = createEl("article", "game-dev-card");
         card.setAttribute("role", "listitem");
         if (isNonEmptyString(proj.id)) {
@@ -411,7 +419,7 @@
         }
 
         card.append(header, contentWrap, footer);
-        devGrid.appendChild(card);
+        targetDevGrid.appendChild(card);
       });
     }
   }

@@ -45,6 +45,7 @@ window.PORTFOLIO_CONTENT = {
     published: [
       {
         id: "cursed-harvest",
+        category: "released",
         code: "JAM-01",
         title: "Cursed Harvest",
         badge: "#40 · Synty Spooky Jam 2026",
@@ -96,6 +97,7 @@ window.PORTFOLIO_CONTENT = {
       },
       {
         id: "my-shadow-quit",
+        category: "jam",
         code: "JAM-02",
         title: "My Shadow Quit: The Last Flame",
         badge: "#73 in Theme · #201 Overall",
@@ -157,6 +159,7 @@ window.PORTFOLIO_CONTENT = {
       },
       {
         id: "1-percent-battery",
+        category: "released",
         code: "MOB-01",
         title: "1% Battery",
         badge: "Google Play Release",
@@ -196,6 +199,7 @@ window.PORTFOLIO_CONTENT = {
       },
       {
         id: "gravity-switch",
+        category: "released",
         code: "MOB-02",
         title: "Gravity Switch",
         badge: "Google Play Release",
@@ -234,6 +238,7 @@ window.PORTFOLIO_CONTENT = {
       },
       {
         id: "neon-drift",
+        category: "released",
         code: "MOB-03",
         title: "NEON DRIFT.",
         badge: "Google Play Release",
@@ -272,6 +277,7 @@ window.PORTFOLIO_CONTENT = {
       },
       {
         id: "recoil-express",
+        category: "jam",
         code: "JAM-03",
         title: "RECOIL EXPRESS: LUCKY CHAMBER",
         badge: "#207 in Fun Factor · #572 Overall",
@@ -318,6 +324,7 @@ window.PORTFOLIO_CONTENT = {
       },
       {
         id: "last-light",
+        category: "jam",
         code: "JAM-04",
         title: "Last Light",
         badge: "2026 Epic AI MegaJam",
@@ -351,6 +358,7 @@ window.PORTFOLIO_CONTENT = {
       },
       {
         id: "dont-follow-my-voice",
+        category: "jam",
         code: "REL-01",
         title: "Don’t Follow My Voice",
         badge: "Released · Desktop",
@@ -478,8 +486,22 @@ window.PORTFOLIO_CONTENT = {
         summary: "A narrative adventure project developed in Unity."
       },
       {
+        id: "abyss-drift",
+        code: "DEV-11",
+        title: "ABYSS DRIFT",
+        status: "In Development",
+        engine: "Unity 6 (URP)",
+        targetPlatform: "Android (Landscape)",
+        summary:
+          "An underwater survival exploration game for Android. Navigate submerged caves and abandoned facilities, manage oxygen and depth pressure, gather resources, and craft equipment to reach deeper areas while avoiding hostile creatures.",
+        extendedDescription:
+          "Explore underwater cave networks and a submerged station, search for air pockets and resources, and improve your equipment to withstand greater depths. Environmental hazards and hostile creatures add pressure to each expedition.",
+        tags: ["Underwater Survival", "Exploration", "Crafting"]
+      },
+      {
         id: "dont-follow-my-voice-vr",
-        code: "DEV-10",
+        category: "vr",
+        code: "DEV-11",
         title: "Don’t Follow My Voice: VR Edition",
         status: "In Development",
         engine: "Unity",
@@ -490,7 +512,8 @@ window.PORTFOLIO_CONTENT = {
       },
       {
         id: "last-light-vr",
-        code: "DEV-11",
+        category: "vr",
+        code: "DEV-12",
         title: "Last Light VR",
         status: "In Development",
         engine: "Unreal Engine 5",
@@ -501,7 +524,8 @@ window.PORTFOLIO_CONTENT = {
       },
       {
         id: "the-last-ritual",
-        code: "DEV-12",
+        category: "vr",
+        code: "DEV-13",
         title: "THE LAST RITUAL",
         status: "In Development",
         stage: "Early Development",
@@ -513,7 +537,8 @@ window.PORTFOLIO_CONTENT = {
       },
       {
         id: "night-shift-0300-am",
-        code: "DEV-13",
+        category: "vr",
+        code: "DEV-14",
         title: "NIGHT SHIFT: 03:00 AM",
         status: "In Development",
         stage: "Pre-production",

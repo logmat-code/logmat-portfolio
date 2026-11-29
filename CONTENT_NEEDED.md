@@ -101,7 +101,7 @@ Published games feature real covers, verified gameplay screenshots, verified con
 
 ## 3. Projects In Development (`games.inDevelopment` in `js/content.js`)
 
-Secondary section featuring 13 in-development titles recovered from confirmed documentation. Excluded projects: TrackDoctor, Tower Drop, Don’t Fall, ONE SECOND, El salto del moco.
+Secondary section featuring 14 in-development titles recovered from confirmed documentation. Excluded projects: TrackDoctor, Tower Drop, Don’t Fall, ONE SECOND, El salto del moco.
 
 1. [x] **The Floor Is Dying** (`DEV-01`): Unity.
 2. [x] **The Last Train** (`DEV-02`): Unity.
@@ -112,10 +112,11 @@ Secondary section featuring 13 in-development titles recovered from confirmed do
 7. [x] **Shopping Therapy** (`DEV-07`): Unity · Target: Android. Pending: public store release/assets.
 8. [x] **MAAG: The Game** (`DEV-08`): Unity · Target: Android. Pending: public store release/assets.
 9. [x] **Final Station** (`DEV-09`): Unity (`logmat-code/final-station` is private; no public link). Pending: platform/assets.
-10. [x] **Don’t Follow My Voice: VR Edition** (`DEV-10`): Unity · Target: Meta Quest. Pending: headset validation & public release.
-11. [x] **Last Light VR** (`DEV-11`): Unreal Engine 5 · Target: Meta Quest 3S. Pending: headset build & validation.
-12. [x] **THE LAST RITUAL** (`DEV-12`): Unity · Early Development · Target: Meta Quest 3 / 3S. Pending: headset validation & assets.
-13. [x] **NIGHT SHIFT: 03:00 AM** (`DEV-13`): Unity · Pre-production · Target: Meta Quest 3 / 3S. Pending: prototype & assets.
+10. [x] **ABYSS DRIFT** (`DEV-10`): Unity 6 (URP) · Target: Android (Landscape). Pending: public store release/assets.
+11. [x] **Don’t Follow My Voice: VR Edition** (`DEV-11`): Unity · Target: Meta Quest. Pending: headset validation & public release.
+12. [x] **Last Light VR** (`DEV-12`): Unreal Engine 5 · Target: Meta Quest 3S. Pending: headset build & validation.
+13. [x] **THE LAST RITUAL** (`DEV-13`): Unity · Early Development · Target: Meta Quest 3 / 3S. Pending: headset validation & assets.
+14. [x] **NIGHT SHIFT: 03:00 AM** (`DEV-14`): Unity · Pre-production · Target: Meta Quest 3 / 3S. Pending: prototype & assets.
 
 ---
 
