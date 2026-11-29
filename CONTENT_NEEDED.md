@@ -101,20 +101,21 @@ Published games feature real covers, verified gameplay screenshots, verified con
 
 ## 3. Projects In Development (`games.inDevelopment` in `js/content.js`)
 
-Secondary section strictly featuring verified in-development titles. Excluded projects: TrackDoctor, Tower Drop, Don’t Fall, ONE SECOND, El salto del moco. No fake mechanics, dates, progress bars, or unconfirmed public links.
+Secondary section featuring 13 in-development titles recovered from confirmed documentation. Excluded projects: TrackDoctor, Tower Drop, Don’t Fall, ONE SECOND, El salto del moco.
 
-1. [x] **The Floor Is Dying** (`DEV-01`): Verified English concept summary configured. Engine: Unity. (Cross-referenced with CV: original audio and visual asset work).
-2. [x] **The Last Train** (`DEV-02`): Verified English concept summary configured (mechanics presented as planned design concepts). Engine: Unity.
-3. [x] **Necromancers Deck** (`DEV-03`): Exact title preserved. Verified English concept summary configured. Engine: Unity.
-4. [x] **Memory Ghost** (`DEV-04`): Narrative investigation concept exploring case structure, evidence and deduction systems, and production direction for a 2D pixel-art vertical slice.
-   - [ ] *Needed when ready for public testing / release*: Public itch.io or store listing, playable build / demo, confirmed game engine, visual asset pack / gameplay screenshots.
-5. [x] **Flesh Circuit** (`DEV-05`): 2D metroidvania concept designed for Metroidvania Month Finale, exploring interconnected exploration and ability-based progression.
-   - [ ] *Needed when ready for public testing / release*: Public itch.io page, playable build / demo, confirmed engine, gameplay screenshots.
-6. [x] **Null Sector** (`DEV-06`): Provisional In Development card (no public release found on itch.io).
-   - [ ] *Needed*: Confirmed description, engine, platform, cover/screenshots, public link.
-7. [x] **Shopping Therapy** (`DEV-07`): Provisional In Development card (no public release found on itch.io).
-   - [ ] *Needed*: Confirmed description, engine, platform, cover/screenshots, public link.
-
+1. [x] **The Floor Is Dying** (`DEV-01`): Unity.
+2. [x] **The Last Train** (`DEV-02`): Unity.
+3. [x] **Necromancers Deck** (`DEV-03`): Unity.
+4. [x] **MEMORY//GHOST** (`DEV-04`): Unity · Target: macOS Apple Silicon. Pending: public release/playtesting.
+5. [x] **Flesh Circuit** (`DEV-05`): Unity · Target: PC (Metroidvania Month 34). Pending: public release link.
+6. [x] **Null Sector** (`DEV-06`): Unreal Engine 5 · Target: Windows PC. Pending: public demo/assets.
+7. [x] **Shopping Therapy** (`DEV-07`): Unity · Target: Android. Pending: public store release/assets.
+8. [x] **MAAG: The Game** (`DEV-08`): Unity · Target: Android. Pending: public store release/assets.
+9. [x] **Final Station** (`DEV-09`): Unity (`logmat-code/final-station` is private; no public link). Pending: platform/assets.
+10. [x] **Don’t Follow My Voice: VR Edition** (`DEV-10`): Unity · Target: Meta Quest. Pending: headset validation & public release.
+11. [x] **Last Light VR** (`DEV-11`): Unreal Engine 5 · Target: Meta Quest 3S. Pending: headset build & validation.
+12. [x] **THE LAST RITUAL** (`DEV-12`): Unity · Early Development · Target: Meta Quest 3 / 3S. Pending: headset validation & assets.
+13. [x] **NIGHT SHIFT: 03:00 AM** (`DEV-13`): Unity · Pre-production · Target: Meta Quest 3 / 3S. Pending: prototype & assets.
 
 ---
 

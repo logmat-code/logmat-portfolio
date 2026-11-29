@@ -417,32 +417,111 @@ window.PORTFOLIO_CONTENT = {
       {
         id: "memory-ghost",
         code: "DEV-04",
-        title: "Memory Ghost",
+        title: "MEMORY//GHOST",
         status: "In Development",
+        engine: "Unity",
+        targetPlatform: "macOS Apple Silicon",
         summary:
-          "A narrative investigation game concept exploring case structure, evidence and deduction systems, and production direction for a 2D pixel-art vertical slice."
+          "A 2D pixel-art narrative investigation game built around interconnected cases, evidence gathering, and deduction.",
+        tags: ["Narrative Investigation", "Deduction", "Pixel Art"]
       },
       {
         id: "flesh-circuit",
         code: "DEV-05",
         title: "Flesh Circuit",
         status: "In Development",
+        engine: "Unity",
+        targetPlatform: "PC",
         summary:
-          "A 2D metroidvania concept designed for Metroidvania Month Finale, exploring interconnected exploration, ability-based progression, and focused scope."
+          "A biomechanical 2D metroidvania featuring interconnected exploration, ability-based traversal, and backtracking through evolving routes.",
+        tags: ["Metroidvania", "Biomechanical", "Exploration"]
       },
       {
         id: "null-sector",
         code: "DEV-06",
         title: "Null Sector",
         status: "In Development",
-        summary: "Independent game project in development."
+        engine: "Unreal Engine 5",
+        targetPlatform: "Windows PC",
+        summary:
+          "A cyberpunk tactical FPS project combining customizable weapons, tactical movement, and hacking systems in a megacity controlled by military AI.",
+        tags: ["Tactical FPS", "Cyberpunk", "Hacking"]
       },
       {
         id: "shopping-therapy",
         code: "DEV-07",
         title: "Shopping Therapy",
         status: "In Development",
-        summary: "Independent game project in development."
+        engine: "Unity",
+        targetPlatform: "Android",
+        summary:
+          "A cartoon-styled 2D mobile action game set across a shopping mall. Fight and dodge enemies, complete objectives, and upgrade equipment and cosmetics as you progress through its stores and floors.",
+        tags: ["Mobile Action", "2D", "Equipment Progression"]
+      },
+      {
+        id: "maag-the-game",
+        code: "DEV-08",
+        title: "MAAG: The Game",
+        status: "In Development",
+        engine: "Unity",
+        targetPlatform: "Android",
+        summary:
+          "A music-driven action game combining a narrative hub, a two-deck DJ console, and top-down survival combat. Mix tracks, build a sonic loadout, and confront a system shaped by the music industry.",
+        tags: ["Music", "Survival Action", "DJ Mixing"]
+      },
+      {
+        id: "final-station",
+        code: "DEV-09",
+        title: "Final Station",
+        status: "In Development",
+        engine: "Unity",
+        summary: "A narrative adventure project developed in Unity."
+      },
+      {
+        id: "dont-follow-my-voice-vr",
+        code: "DEV-10",
+        title: "Don’t Follow My Voice: VR Edition",
+        status: "In Development",
+        engine: "Unity",
+        targetPlatform: "Meta Quest",
+        summary:
+          "A standalone VR adaptation of Don’t Follow My Voice, bringing its psychological horror, exploration, and unreliable instructions into an immersive first-person experience.",
+        tags: ["VR", "Psychological Horror", "Narrative"]
+      },
+      {
+        id: "last-light-vr",
+        code: "DEV-11",
+        title: "Last Light VR",
+        status: "In Development",
+        engine: "Unreal Engine 5",
+        targetPlatform: "Meta Quest 3S",
+        summary:
+          "A standalone VR adaptation of Last Light, centered on flashlight interaction, limited battery power, and terminal-based escape objectives inside an underground power station.",
+        tags: ["VR", "Survival Horror", "Resource Management"]
+      },
+      {
+        id: "the-last-ritual",
+        code: "DEV-12",
+        title: "THE LAST RITUAL",
+        status: "In Development",
+        stage: "Early Development",
+        engine: "Unity",
+        targetPlatform: "Meta Quest 3 / 3S",
+        summary:
+          "A VR tower defense and deckbuilding project where you command a necromancer’s war table, summon creatures, and defend an altar.",
+        tags: ["VR", "Tower Defense", "Deckbuilding"]
+      },
+      {
+        id: "night-shift-0300-am",
+        code: "DEV-13",
+        title: "NIGHT SHIFT: 03:00 AM",
+        status: "In Development",
+        stage: "Pre-production",
+        engine: "Unity",
+        targetPlatform: "Meta Quest 3 / 3S",
+        summary:
+          "A psychological horror VR project set during the night shift at an isolated gas station. Follow a notebook of rules and investigate unsettling anomalies as the shift progresses.",
+        tags: ["VR", "Psychological Horror", "Simulation"]
       }
     ]
   },

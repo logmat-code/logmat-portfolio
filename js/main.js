@@ -363,11 +363,14 @@
           card.id = `project-${proj.id}`;
         }
 
-        // Header: Code (DEV-0X) + Status Pill
+        // Header: Code (DEV-0X) + Status / Stage Pill
         const header = createEl("div", "dev-card-header");
+        const statusText = isNonEmptyString(proj.stage)
+          ? `${proj.status || "In Development"} · ${proj.stage}`
+          : proj.status || "In Development";
         header.append(
           createEl("span", "mono-tag", proj.code || "DEV"),
-          createEl("span", "dev-status-pill", proj.status || "In Development")
+          createEl("span", "dev-status-pill", statusText)
         );
 
         // Content: Title + Concept Summary
@@ -387,11 +390,23 @@
           contentWrap.appendChild(pendingEl);
         }
 
-        // Footer / Meta: Confirmed Engine (if verified)
+        // Footer / Meta: Confirmed Engine, Target Platform & Tags
         const footer = createEl("div", "dev-card-footer");
+        const tagRow = createEl("div", "dev-tag-row");
         if (isNonEmptyString(proj.engine)) {
-          const tagRow = createEl("div", "dev-tag-row");
           tagRow.appendChild(createEl("span", "tech-tag", proj.engine));
+        }
+        if (isNonEmptyString(proj.targetPlatform)) {
+          tagRow.appendChild(
+            createEl("span", "tech-tag", `Target: ${proj.targetPlatform}`)
+          );
+        }
+        if (Array.isArray(proj.tags)) {
+          proj.tags.filter(isNonEmptyString).forEach((tag) => {
+            tagRow.appendChild(createEl("span", "tech-tag", tag));
+          });
+        }
+        if (tagRow.children.length > 0) {
           footer.appendChild(tagRow);
         }
 

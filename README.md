@@ -82,13 +82,20 @@ All texts, games, music embeds, and contact details are managed in `js/content.j
 - Direct external links to Google Play and itch.io are displayed by default. If you configure a direct embed build URL in `play.embedBuildUrl`, the "Play Here" in-portfolio modal button activates automatically for browser builds.
 
 ### 2.2 Projects in Development (`games.inDevelopment`)
-Secondary section featuring the 6 confirmed in-development titles:
+Secondary section featuring the 13 recovered in-development titles:
 1. `The Floor Is Dying` (DEV-01)
 2. `The Last Train` (DEV-02)
 3. `Necromancers Deck` (DEV-03)
-4. `Don’t Follow My Voice` (DEV-04)
-5. `Memory Ghost` (DEV-05)
-6. `Flesh Circuit` (DEV-06)
+4. `MEMORY//GHOST` (DEV-04)
+5. `Flesh Circuit` (DEV-05)
+6. `Null Sector` (DEV-06)
+7. `Shopping Therapy` (DEV-07)
+8. `MAAG: The Game` (DEV-08)
+9. `Final Station` (DEV-09)
+10. `Don’t Follow My Voice: VR Edition` (DEV-10)
+11. `Last Light VR` (DEV-11)
+12. `THE LAST RITUAL` (DEV-12)
+13. `NIGHT SHIFT: 03:00 AM` (DEV-13)
 
 ### 2.3 Streaming Music (`music`)
 - `music.players.spotify`: Spotify artist embed code (`5Zq2V6HMOv0bzVRYX0ett6`).
